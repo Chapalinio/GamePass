@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BLL/BLL.csproj" Id="4c2565f8-6752-4154-bb35-ee08f967173e" />
+  <Project Path="DLL/DLL.csproj" Id="00b9353c-d69c-400c-8205-fc041538de44" />
+  <Project Path="Domain/Domain.csproj" Id="ace67c6d-f598-4868-b396-0a72f55bbcb4" />
+  <Project Path="UI/UI.csproj" />
+</Solution>
